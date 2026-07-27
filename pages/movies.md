@@ -196,6 +196,21 @@ Once a movie is marked as **Watched**, a **Watch Again** button appears in the h
 2. Resets the movie's watch status so you can track a fresh viewing
 3. Records the rewatch in your [Watch History](watchHistory.md) with a watch count greater than 1
 
+### Copy or Move to Another Profile
+
+![Movie Details Copy Button Screenshot](../images/movies/movies_movie_details_copy.png)
+
+When the account has more than one profile, a **Copy/Move to Profile** button lets you transfer this movie's favorite, watch status, watch history, and rating/note to another profile:
+
+1. Click **Copy/Move to Profile**
+2. Choose the target profile
+3. Choose **Copy** (keeps the movie on this profile too) or **Move** (removes it from this profile)
+4. Confirm
+
+**Copy** leaves this profile untouched. **Move** removes the movie's favorite, watch status, watch history, and rating/note from this profile — this can't be undone automatically, so it's best used for corrections rather than routine organizing. After a move, you're returned to the movies list since the movie is no longer part of this profile.
+
+![Movie Details Copy Dialog Screenshot](../images/movies/movies_movie_details_copy_dialog.png)
+
 ## Ratings
 
 ### Your Rating & Notes

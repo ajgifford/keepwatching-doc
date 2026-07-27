@@ -221,11 +221,20 @@ The profiles section displays all profiles associated with your account as indiv
 
 1. Click the "Add" chip button in the Profiles section header
 2. Enter a name for the new profile
-3. Click "Save" to create the profile
-4. The new profile will appear as a card in the profiles section
+3. If your account has other profiles, you can optionally turn on **"Copy watch history from an existing profile"** and choose which profile to copy — see below
+4. Click "Save" to create the profile
+5. The new profile will appear as a card in the profiles section
 
 ![Manage Account Screenshot Add Profile Before Image](../images/manageAccount/manage_account_add.png)
 ![Manage Account Screenshot Add Profile After Image](../images/manageAccount/manage_account_after_add.png)
+
+#### Copying an Existing Profile
+
+Turning on the copy toggle seeds the new profile with a snapshot of another profile's data, taken at the moment of creation — nothing stays linked afterward, so the two profiles can be edited independently right away. This is useful for splitting a profile that two people were sharing (each keeps credit for what was already watched together), or for quickly bootstrapping a new profile with a similar library.
+
+**Copied:** favorites, watch status, watch history, ratings & notes, and achievements/badges.
+
+**Not copied:** community recommendations (an authored message to the community, not a viewing fact) and account-level preferences (already shared across all profiles on the account).
 
 ### Profile Cards
 

@@ -124,6 +124,7 @@ The top section displays:
 - **Watch Status Control**: Master control for entire show status
 - **Recommend Button**: Share this show with the KeepWatching community (see [Ratings & Recommendations](#ratings--recommendations) below)
 - **Start Rewatch Button**: Appears once the show is Watched or Up to Date; starts a new tracked viewing pass (see [Rewatch](#rewatch) below)
+- **Copy/Move to Profile Button**: Transfer this show to another profile on the account (see [Copy or Move to Another Profile](#copy-or-move-to-another-profile) below)
 
 ### Navigation
 
@@ -170,6 +171,21 @@ Once a show is fully **Watched** or **Up to Date**, a **Start Rewatch** button a
 3. Records the rewatch in your [Watch History](watchHistory.md) with a watch count greater than 1
 
 Individual seasons also have a rewatch option, and individual episodes can be marked as rewatched directly from the episode list.
+
+### Copy or Move to Another Profile
+
+![Show Details Copy Button Screenshot](../images/shows/shows_show_details_copy.png)
+
+The **Copy/Move to Profile** button (only shown when the account has more than one profile) transfers this show's favorite, watch status, watch history, and rating/note to another profile on the account:
+
+1. Click **Copy/Move to Profile**
+2. Choose the target profile
+3. Choose **Copy** (keeps the show on this profile too) or **Move** (removes it from this profile)
+4. Confirm
+
+**Copy** leaves this profile untouched and simply adds the same data to the target profile. **Move** removes the show's favorite, watch status, watch history, and rating/note from this profile — this can't be undone automatically, so use it for corrections (e.g. a show tracked under the wrong profile) rather than routine organizing. After a move, you're returned to the shows list since the show is no longer part of this profile.
+
+![Show Details Copy Dialog Screenshot](../images/shows/shows_show_details_copy_dialog.png)
 
 ### Catch-Up Mode
 
