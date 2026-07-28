@@ -309,13 +309,26 @@ When you mark an entire season as watched for the first time, a dialog asks whet
 
 ![Out-of-Order Watch Prompt Screenshot](../images/shows/shows_show_details_out_of_order_prompt.png)
 
-If you mark an episode as watched but earlier episodes in the same season haven't been marked, a prompt asks whether to mark the skipped episodes as prior watches. The same logic applies when you mark a season as watched but earlier seasons are still unwatched — in that case you get three choices:
+If you mark an episode as watched but earlier episodes in the same season haven't been marked, a prompt asks whether to mark the skipped episodes as prior watches too. The same logic applies when you mark a season as watched but earlier seasons are still unwatched — in that case you get three choices:
 
-- **Mark as previously watched** — records the earlier seasons as prior watches using their original air dates
-- **Mark as skipped** — marks the earlier seasons as **Skipped** instead of watched (see [Season Skipping](#season-skipping) below)
-- **No, just \[this season\]** — leaves the earlier seasons untouched and only updates the season you selected
+- **Just mark \[this season\]** — leaves the earlier seasons untouched and only updates the season you selected. This is the default option
+- **Mark earlier seasons as previously watched** — records the earlier seasons as prior watches using their original air dates
+- **Mark earlier seasons as skipped** — marks the earlier seasons as **Skipped** instead of watched (see [Season Skipping](#season-skipping) below)
 
 These prompts prevent accidental gaps in your history.
+
+#### When these prompts don't appear
+
+Watching a show out of order isn't always a mistake — TV channels air reruns of shows like game shows and talk shows in whatever order they happen to schedule them, not necessarily the original broadcast order. Two things keep the prompts from becoming a nuisance in that situation:
+
+- **Automatic pattern detection** — looks for evidence of out-of-order viewing anywhere in the show:
+  - **Across seasons**: any progress (even partial) on a later season while an earlier, fully-aired season has zero progress. The later season doesn't need to be fully watched — this also covers shows scattered across many seasons that may never be 100% complete
+  - **Within a season**: a later episode watched while an earlier, aired episode in that same season is untouched
+
+  Once either kind of evidence is found **anywhere in the show**, both prompt types stop appearing for that show going forward — including in a season that hasn't shown any gaps of its own yet. Marking things out of order in one season is treated as evidence of how you watch the whole show, not just that season.
+
+  Either way, the very first jump still prompts, since there's nothing to detect yet
+- **"Don't ask again for this show"** — both prompts include a checkbox that suppresses future out-of-order prompts for that show immediately, without waiting for the automatic detection to kick in. This preference is account-wide (it applies across every profile on the account, the same as your other account preferences), and can be turned back on with the **Warn about watch order** switch above the season list on the **Seasons & Episodes** tab
 
 ### Season Skipping
 
