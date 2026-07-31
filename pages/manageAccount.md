@@ -177,7 +177,7 @@ Click the statistics icon next to your account name to view comprehensive accoun
   - **Skip Rate**: How many seasons have been marked Skipped, and which shows have the most skipped seasons
   - **Watchlist Usage**: Currently-queued items, average time in queue, add/remove churn, and completion rate (watched vs. abandoned) for the watchlist
 
-- **Time Window Selector**: A **Time window** control (30D / 90D / 6M / 1Y / All) above the Enhanced Statistics scopes them to a specific period. It applies to Velocity, Timeline, Binge Patterns, Streaks, Seasonal Trends, Time-to-Watch, Content Depth, and Content Discovery — Milestones, Abandonment Risk, Unaired Content, Rewatches, Skip Rate, and Watchlist Usage always reflect lifetime data regardless of the selected window
+- **Time Window Selector**: A **Time window** control (30D / 90D / 6M / 1Y / All) above the Enhanced Statistics scopes them to a specific period. It applies to Velocity, Timeline, Binge Patterns, Streaks, Seasonal Trends, Time-to-Watch, Content Depth, Content Discovery, and Watchlist Usage. Within Rewatches, only the episode and season counts/lists are scoped to the window — show and movie rewatch totals always reflect lifetime data, as do Milestones, Abandonment Risk, Unaired Content, and Skip Rate
 
 ![Manage Account Screenshot Time Window Selector](../images/manageAccount/manage_account_stats_time_window.png)
 
@@ -304,7 +304,7 @@ Select **View Stats** from a profile card's Explore menu to see detailed analyti
   - **Skip Rate**: How many seasons this profile has marked Skipped, and which shows have the most skipped seasons
   - **Watchlist Usage**: Currently-queued items, average time in queue, add/remove churn, and completion rate (watched vs. abandoned) for this profile's watchlist
 
-- **Time Window Selector**: The same **Time window** control (30D / 90D / 6M / 1Y / All) described in [Account Statistics](#account-statistics) above scopes the Enhanced Statistics to a specific period — Milestones, Abandonment Risk, Unaired Content, Rewatches, Skip Rate, and Watchlist Usage are unaffected and always show lifetime data
+- **Time Window Selector**: The same **Time window** control (30D / 90D / 6M / 1Y / All) described in [Account Statistics](#account-statistics) above scopes the Enhanced Statistics to a specific period, including Watchlist Usage. Within Rewatches, only the episode and season counts/lists are scoped to the window — show and movie rewatch totals, along with Milestones, Abandonment Risk, Unaired Content, and Skip Rate, always show lifetime data
 
 ![Manage Account Screenshot Profile Stats Joan](../images/manageAccount/manage_account_profile_stats_joan.png)
 
