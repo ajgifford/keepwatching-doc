@@ -145,7 +145,9 @@ Below the main show information, a collapsible **Your Rating & Notes** section l
 - **Notes**: Add optional private notes visible only to you
 - **Save / Delete**: Save your rating or remove it entirely
 
-Your rating is stored per profile, so different family members can each have their own rating for the same show.
+Your rating is stored per profile, so different family members can each have their own rating for the same show. This
+note is separate from the per-episode and per-season notes described in [Episode Management](#episode-management)
+below — this one covers the show as a whole and always comes with a star rating attached.
 
 #### Recommending to the Community
 
@@ -239,6 +241,7 @@ This comprehensive view includes:
 - **Season Watch Status**: Control for marking entire seasons as watched/unwatched
 - **Skip Season**: A dedicated skip icon lets you mark an unwatched, aired season as **Skipped** instead — see [Season Skipping](#season-skipping) below
 - **Visual Indicators**: Clear watch status icons for quick identification
+- **Season Notes**: A note icon next to the watch-status controls lets you jot a personal note about the season (filled when a note exists, outline when empty); click it to open a small editor with the note text and Save/Delete controls
 
 #### Episode Management
 
@@ -247,6 +250,7 @@ This comprehensive view includes:
 - **Episode Images**: Still images from each episode when available
 - **Individual Controls**: Mark each episode as watched or unwatched
 - **Progress Tracking**: Visual indicators show which episodes you've completed
+- **Episode Notes**: A note icon next to each episode's watch-status control lets you jot a personal note about that episode, using the same filled/outline editor as season notes
 
 ![Show Details Seasons & Episodes Tab Screenshot](../images/shows/shows_show_details_seasons_episodes.png)
 
@@ -328,6 +332,7 @@ Watching a show out of order isn't always a mistake — TV channels air reruns o
   Once either kind of evidence is found **anywhere in the show**, both prompt types stop appearing for that show going forward — including in a season that hasn't shown any gaps of its own yet. Marking things out of order in one season is treated as evidence of how you watch the whole show, not just that season.
 
   Either way, the very first jump still prompts, since there's nothing to detect yet
+
 - **"Don't ask again for this show"** — both prompts include a checkbox that suppresses future out-of-order prompts for that show immediately, without waiting for the automatic detection to kick in. This preference is account-wide (it applies across every profile on the account, the same as your other account preferences), and can be turned back on with the **Warn about watch order** switch above the season list on the **Seasons & Episodes** tab
 
 ### Season Skipping
