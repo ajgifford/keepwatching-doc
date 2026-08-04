@@ -11,6 +11,7 @@ The Discover page is your gateway to finding new and trending content across all
 - [Trending Content Discovery](#trending-content-discovery)
 - [Service-Specific Discovery](#service-specific-discovery)
 - [Community Discovery](#community-discovery)
+- [For You Discovery](#for-you-discovery)
 - [Working with Search Results](#working-with-search-results)
 - [Tips for Better Discovery](#tips-for-better-discovery)
 - [Troubleshooting Common Issues](#troubleshooting-common-issues)
@@ -18,21 +19,23 @@ The Discover page is your gateway to finding new and trending content across all
 
 ## Overview
 
-The Discover page offers three main discovery modes:
+The Discover page offers four main discovery modes:
 
 - **Trending Content** - Find what's popular right now across all platforms
 - **By Service** - Browse content from specific streaming services with advanced filtering
 - **Community** - Browse content recommended by other KeepWatching users
+- **For You** - See a feed personalized to your own ratings and favorites
 
 ![Discover Tabs Screenshot](../images/discover/discover_tabs.png)
 
 ## Getting Started
 
-When you first visit the Discover page, you'll see three tabs at the top:
+When you first visit the Discover page, you'll see four tabs at the top:
 
 1. **Trending Content** - For finding popular shows and movies
 2. **By Service** - For browsing specific streaming platforms
 3. **Community** - For browsing community recommendations
+4. **For You** - For a feed tailored to your own taste
 
 ## Trending Content Discovery
 
@@ -105,6 +108,20 @@ The "By Service" tab lets you explore content from these major platforms:
 The **Community** tab shows the same community-recommended content feed available on the [Home](home.md) page's Community tab — recommendation cards showing how many times each title has been recommended and its average rating, a content-type filter (All/Shows/Movies), a favorite button to add the title directly to your collection, and a reviews link to see individual ratings and messages. See [Home](home.md#6-community-tab) for the full breakdown.
 
 ![Discover Community Tab Screenshot](../images/discover/discover_community.png)
+
+## For You Discovery
+
+The **For You** tab is a personalized feed built from your own ratings and favorites, distinct from the community-wide recommendations on the Community tab.
+
+Each day, KeepWatching looks at your top-rated shows and movies (3 stars and up), backfilled with your most recently favorited titles if you haven't rated much yet, and uses those as "seeds" to pull similar and recommended titles. Results are scored by how well they match your taste — factoring in the seed's rating and how closely the genres line up with what you already watch — then merged into a single ranked, mixed show-and-movie feed. Anything you've already favorited, watched, or added to your watchlist is automatically excluded.
+
+![Discover For You Tab Screenshot](../images/discover/discover_for_you.png)
+
+Because the feed is generated once a day rather than recomputed on every visit, it won't change the moment you rate or favorite something new — check back the next day to see it reflected.
+
+### If You're New Here
+
+If you haven't rated or favorited anything yet, the For You tab will show a prompt to rate or favorite a few shows and movies instead of an empty list. Once you have some ratings or favorites, a personalized feed will appear after the next daily refresh.
 
 ## Working with Search Results
 
