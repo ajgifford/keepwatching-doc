@@ -16,7 +16,11 @@ KeepWatching provides a secure and user-friendly authentication system powered b
 
 ## Getting Started
 
-When you first visit KeepWatching, you'll be greeted with a beautiful landing page that showcases the app's features. The authentication system automatically detects whether you're logged in and redirects you appropriately.
+When you first visit KeepWatching, you'll be greeted with a landing page that showcases the app's features. Below the
+feature slideshow, the page also shows a live "See What's Trending" strip pulled from real, current TV/movie data, and
+a "See It In Action" screenshot gallery — so you can see actual content and the real UI before creating an account.
+Clicking any trending title takes you to the registration page. The authentication system automatically detects
+whether you're logged in and redirects you appropriately.
 
 ![Landing Page Screenshot](../images/authentication/auth_landing_page.png)
 
@@ -104,7 +108,8 @@ The traditional login method using your registered credentials:
 
 For quick and secure access using your Google account:
 
-1. On the login page, click **"Sign In/Register with Google"**
+1. Click **"Sign In/Register with Google"** on the login page, or **"Sign Up with Google"** on the registration page
+   — both use the same Google authentication flow
 2. Choose your Google account from the popup
 3. Grant necessary permissions
 4. Automatic account creation or login
