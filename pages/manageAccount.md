@@ -73,8 +73,9 @@ The account name section also includes action buttons for:
 - **Statistics** (chart icon) - View account-wide statistics
 - **Review Watch History** (history icon) - Review and fix bulk-imported watch history
 - **Preferences** (gear icon) - Configure application preferences
-- **Install** (device icon) - Install KeepWatching as an app on this device; only appears when your browser supports installation
+- **Setup Checklist** (checklist icon) - Jump to your [onboarding checklist](authentication.md#onboarding-checklist) at any time, even after everything is done or skipped
 - **Delete Account** (trash icon) - Permanently delete your account
+- **Install** (device icon) - Install KeepWatching as an app on this device; only appears when your browser supports installation
 
 ![Manage Account Screenshot Account Details Image](../images/manageAccount/manage_account_account_details.png)
 
@@ -222,8 +223,9 @@ The profiles section displays all profiles associated with your account as indiv
 1. Click the "Add" chip button in the Profiles section header
 2. Enter a name for the new profile
 3. If your account has other profiles, you can optionally turn on **"Copy watch history from an existing profile"** and choose which profile to copy — see below
-4. Click "Save" to create the profile
-5. The new profile will appear as a card in the profiles section
+4. Optionally turn on **"Switch to this profile once created"** — see below
+5. Click "Save" to create the profile
+6. The new profile will appear as a card in the profiles section (and if you turned on the switch option, you'll be taken straight to its [onboarding checklist](authentication.md#onboarding-checklist) instead)
 
 ![Manage Account Screenshot Add Profile Before Image](../images/manageAccount/manage_account_add.png)
 ![Manage Account Screenshot Add Profile After Image](../images/manageAccount/manage_account_after_add.png)
@@ -235,6 +237,10 @@ Turning on the copy toggle seeds the new profile with a snapshot of another prof
 **Copied:** favorites, watch status, watch history, ratings & notes, and achievements/badges.
 
 **Not copied:** community recommendations (an authored message to the community, not a viewing fact) and account-level preferences (already shared across all profiles on the account).
+
+#### Switching to the New Profile
+
+Turning on **"Switch to this profile once created"** makes the new profile active immediately after saving and takes you to its own [onboarding checklist](authentication.md#onboarding-checklist) — handy for setting it up right away instead of doing it later from the profile switcher. Leave it off to keep working in your current profile; the new one is still created and appears as a card either way. This toggle is off by default.
 
 ### Profile Cards
 

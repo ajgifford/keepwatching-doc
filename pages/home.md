@@ -41,9 +41,17 @@ Four summary cards provide instant insights into your viewing habits:
 
 ![Home Page Profile Card Screenshot](../images/home/home_profile_card.png)
 
+### Onboarding Checklist Teaser
+
+While your [onboarding checklist](authentication.md#onboarding-checklist) still has unresolved items, a small "N things left to set up — Finish Setup" link appears below the Quick Stats cards, above the Achievements Teaser if both are showing. Click it to jump back into the checklist. It disappears once every item is done or skipped — this is a passive reminder, not a gate, so you can ignore it and use the rest of the app freely in the meantime.
+
+![Home Page Profile Card Secondary Screenshot](../images/home/home_profile_card_secondary.png)
+
 ### Achievements Teaser
 
 Once you've unlocked at least one badge, a small "N badges earned — View Achievements" link appears below the Quick Stats cards. Click it to open the [Achievements](achievements.md) page, which shows every badge you can earn — tiered Bronze through Platinum — for episodes/movies/hours watched, shows completed, and membership anniversaries. It doesn't appear at all until you've unlocked your first badge.
+
+![Home Page Profile Card Achievements Button Screenshot](../images/home/home_achievements_button.png)
 
 ### Recap Banner
 

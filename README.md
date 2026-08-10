@@ -78,6 +78,9 @@ A modern React-based web application for tracking your favorite TV shows and mov
 - Automatic account creation and profile setup
 - Email verification support
 - Secure token-based API communication
+- Post-registration onboarding checklist with profile- and account-level setup steps, each
+  independently skippable and reversible — a guide, not a gate, with a passive Home banner
+  reminder while items remain unresolved
 
 ### Content Management
 
@@ -166,7 +169,7 @@ A modern React-based web application for tracking your favorite TV shows and mov
 
 ### [Authentication](./pages/authentication.md)
 
-Secure user authentication system allowing account creation with email/password or Google OAuth, plus logout functionality. Includes email verification and password reset capabilities through Firebase Authentication.
+Secure user authentication system allowing account creation with email/password or Google OAuth, plus logout functionality. Includes email verification and password reset capabilities through Firebase Authentication, plus a post-registration onboarding checklist that helps new accounts and profiles get set up before landing on an empty dashboard.
 
 ### [Home](./pages/home.md)
 

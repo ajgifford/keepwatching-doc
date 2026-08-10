@@ -10,6 +10,7 @@ KeepWatching provides a secure and user-friendly authentication system powered b
 - [Registration](#registration)
 - [Login Methods](#login-methods)
 - [Email Verification](#email-verification)
+- [Onboarding Checklist](#onboarding-checklist)
 - [Account Management](#account-management)
 - [Security Features](#security-features)
 - [Troubleshooting](#troubleshooting)
@@ -77,7 +78,8 @@ After submitting valid information:
 2. **Email verification**: A verification email is automatically sent
 3. **Profile setup**: A default profile is created for you
 4. **Automatic login**: You're immediately logged into your new account
-5. **Dashboard redirect**: You're taken to your personalized dashboard
+5. **Onboarding checklist**: You're taken to a short checklist to help you get set up, rather
+   than straight to an empty dashboard (see [Onboarding Checklist](#onboarding-checklist) below)
 
 ![Register Success Screenshot](../images/authentication/auth_register_success.png)
 
@@ -128,6 +130,7 @@ For **new users**:
 - Account is automatically created using Google profile information
 - Email verification is handled by Google
 - Default profile is set up immediately
+- You land on the same onboarding checklist as email/password registration (see below)
 
 For **existing users**:
 
@@ -171,6 +174,67 @@ Your verification status is displayed in the account management section:
 - **Account recovery**: Enables password reset functionality
 - **Important notifications**: Receive updates about your account
 - **Feature access**: Some features may require verified email
+
+## Onboarding Checklist
+
+New accounts land on a short "Let's Get You Set Up" checklist instead of an empty dashboard, with
+separate sections for profile-level and account-level setup:
+
+**Set Up This Profile**
+
+- **Favorite Something To Watch** — search and favorite a show or movie right from the checklist,
+  without leaving the page
+- **Add A Profile Picture**
+- **Try The Watchlist**
+
+**Set Up Your Account**
+
+- **Verify Your Email** — resend the verification email from the checklist itself
+- **Add An Account Picture**
+- **Add Another Profile** — for other people watching on the account. Turn on **"Switch to this
+  profile once created"** in the [Add Profile dialog](manageAccount.md#adding-a-new-profile) to
+  jump straight into the new profile's own checklist instead of staying on this one
+- **Review Your Preferences**
+
+A progress bar at the top of the page tracks how many of the (up to) seven items are done.
+
+![Onboarding Checklist Screenshot](../images/authentication/auth_onboarding_checklist.png)
+
+_Screenshot needed (new): the onboarding checklist page, showing both sections, the progress bar,
+and ideally the inline search expanded on the Favorite Something To Watch item._
+
+Each item can be completed or individually **skipped** — there's no requirement to finish every
+item, and skipping one never hides or blocks the others. A skipped item can be reopened any time
+with its **Revisit** button, which clears it back to pending so it's picked up fresh (including
+immediately showing done if you'd already done the thing since skipping it). Items you've already
+made progress on are detected automatically the next time the checklist loads (for example, if
+you've already favorited something or added a second profile before visiting the checklist page,
+that item shows as done without any extra action).
+
+**Favoriting without leaving the page**: the "Favorite Something To Watch" item has a full search
+bar built in, with **Hide Search** / **Show Search** (or **Add More Favorites**, once you've
+favorited something) to collapse it out of the way — handy since search results can get long.
+Landing here for the first time after registering opens it automatically; revisiting later from
+Manage Account or Home starts it collapsed, but it's always one click away.
+
+**Not a gate** — the checklist is a guide, not a wall. Each time you register or log in, if
+anything is still unresolved you land here first (briefly showing a loading state while that's
+being determined) — but that's a one-time landing spot for that login, not a recurring
+interruption. From here you're free to navigate anywhere in the app with items still pending:
+nothing redirects you back. A small "N things left to set up — Finish Setup" link in the profile
+banner on [Home](home.md) serves as a passive reminder instead, and a **Setup Checklist** icon on
+the Manage Account page links back at any time — including after everything is done or skipped.
+
+A **Back** button appears in the top-left corner whenever you've navigated here manually (from
+Home or Manage Account, or after switching to a newly created profile) and takes you back to
+wherever you came from. It's hidden on the guided first-visit landing, where there's no meaningful
+"back" destination.
+
+Each profile on an account gets its own "Set Up This Profile" checklist, including profiles
+created after the account's own checklist is already finished.
+
+Finishing the whole checklist (every item done or skipped) unlocks the **All Set Up**
+achievement badge — see [Achievements](./achievements.md).
 
 ## Account Management
 
