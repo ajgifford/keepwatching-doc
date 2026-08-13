@@ -42,11 +42,12 @@ The Movies page provides targeted filtering options accessible through the **Fil
 #### Available Filters:
 
 1. **Genre Filter**: Browse movies by genre (Action, Comedy, Drama, Horror, etc.)
-2. **Streaming Service Filter**: Find movies available on specific platforms
+2. **Streaming Service Filter**: Find movies available on a specific platform
 3. **Watch Status Filter**: Organize by viewing status:
    - **Unaired**: Movies not yet released
    - **Not Watched**: Movies in your watchlist you haven't seen
    - **Watched**: Movies you've completed
+4. **My Services Only**: A checkbox that narrows the list to movies available on any of the services you've selected as "mine" in [Preferences](manageAccount.md#preferences). Has no effect until you've selected at least one service there.
 
 ### Using Movie Filters
 
@@ -84,6 +85,7 @@ Each movie in your collection shows comprehensive information:
 - **Technical Details**: Runtime, MPA rating (G, PG, PG-13, R, etc.)
 - **Genre Tags**: Category classifications
 - **Streaming Services**: Where the movie is currently available
+- **"On Your Services" Badge**: Appears next to the title when the movie is available on one of the services you've selected as "mine" in [Preferences](manageAccount.md#preferences)
 - **Quick Action Controls**: Favorite removal and watch status buttons
 
 ### Collection Management
@@ -132,6 +134,7 @@ The Movie Details page features a cinematic layout:
 #### Visual Elements
 
 - **Backdrop Image**: Large promotional image creating an immersive header
+- **"On Your Services" Badge**: Appears in the top-right corner of the backdrop when the movie is available on one of the services you've selected as "mine" in [Preferences](manageAccount.md#preferences)
 - **Movie Poster**: Official poster overlaid on the backdrop
 - **Title Display**: Prominent movie title with year
 - **Watch Status Control**: Large, prominent button for marking watched/unwatched

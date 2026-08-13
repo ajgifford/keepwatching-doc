@@ -40,13 +40,14 @@ The Shows page includes powerful filtering capabilities accessible through the *
 #### Available Filters:
 
 1. **Genre Filter**: Filter shows by specific genres (Action, Comedy, Drama, etc.)
-2. **Streaming Service Filter**: Find shows available on specific platforms (Netflix, Disney+, HBO Max, etc.)
+2. **Streaming Service Filter**: Find shows available on a specific platform (Netflix, Disney+, HBO Max, etc.)
 3. **Watch Status Filter**: Filter by your viewing progress:
    - **Unaired**: Shows that haven't premiered yet
    - **Not Watched**: Shows you've added but haven't started
    - **Watching**: Shows you're currently following
    - **Up To Date**: Shows where you've watched all available episodes
    - **Watched**: Shows you've completed
+4. **My Services Only**: A checkbox that narrows the list to shows available on any of the services you've selected as "mine" in [Preferences](manageAccount.md#preferences). Has no effect until you've selected at least one service there.
 
 ### Using Filters
 
@@ -77,6 +78,7 @@ Each show in the list displays comprehensive information:
 - **Title and Description**: Basic show information
 - **Show Details**: Type (Series/Miniseries), status (Continuing/Ended), genres
 - **Network and Streaming**: Where the show airs and streams
+- **"On Your Services" Badge**: Appears next to the title when the show is available on one of the services you've selected as "mine" in [Preferences](manageAccount.md#preferences)
 - **Season/Episode Count**: Total seasons and episodes
 - **Episode Information**: Last and next episode details
 - **Quick Actions**: Favorite removal and watch status change buttons
@@ -116,6 +118,7 @@ Clicking on any show takes you to the detailed Show Details page, where you can 
 The top section displays:
 
 - **Backdrop Image**: Large promotional image
+- **"On Your Services" Badge**: Appears in the top-right corner of the backdrop when the show is available on one of the services you've selected as "mine" in [Preferences](manageAccount.md#preferences)
 - **Poster**: Show poster overlaid on the backdrop
 - **Title and Description**: Complete show synopsis
 - **Key Details**: Release year, seasons, episodes, rating

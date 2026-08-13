@@ -102,7 +102,9 @@ Click the preferences icon (gear) next to your account name to configure applica
 
 ![Manage Account Screenshot Preferences](../images/manageAccount/manage_account_preferences.png)
 
-**Preferences include:**
+The dialog is organized into three tabs:
+
+**Appearance**
 
 - **Theme Selection**: Choose between Light, Dark, or Auto theme
   - Light: Always use light theme
@@ -115,13 +117,23 @@ Click the preferences icon (gear) next to your account name to configure applica
   - Always absolute: always shows the date using your chosen Date Format
 - **Time Format**: Choose 12-hour (2:30 PM) or 24-hour (14:30) time
 - **Live Preview**: A preview box shows a sample content date, milestone date, and date & time formatted using your current selections, so you can see the effect before saving
+
+**Notifications**
+
 - **Email Preferences**: Configure email notifications
   - Weekly Digest: Receive weekly summary emails (requires verified email)
 - **Notification Preferences**: Control which automatic notifications you receive
   - New season alerts: notify when a new season of a favorited show is available
   - New episode alerts: notify when individual new episodes of favorited shows are available
 
-The preferences dialog allows you to customize your viewing experience across all devices. Changes are saved when you click the "Save" button.
+**Networks/Streaming Services**
+
+- **My Networks/Streaming Services**: Check off the networks and streaming services your account actually has access to, from the full list KeepWatching tracks (placeholder registry entries like "Coming Soon" and "Unavailable" are left out, since they aren't real services). Includes both cable/broadcast networks (e.g. ABC, ESPN, A&E) and streaming platforms (e.g. Netflix, Hulu), and there's a **Select All / Deselect All** button to toggle everything at once. This is account-wide (not per-profile) and powers two things:
+  - The **"My Services Only"** filter on the [Shows](shows.md) and [Movies](movies.md) pages
+  - The **"On Your Services"** badge shown on favorited shows and movies that are available on one of your selected networks/services
+  - Leave every box unchecked if you'd rather not use either feature — nothing is filtered and no badges appear until you select at least one
+
+The preferences dialog allows you to customize your viewing experience across all devices. Each tab's changes are saved together when you click the "Save" button.
 
 **Note**: Email preferences require a verified email address to enable.
 
