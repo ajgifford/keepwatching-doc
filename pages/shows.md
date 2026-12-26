@@ -124,6 +124,7 @@ The top section displays:
 - **Key Details**: Release year, seasons, episodes, rating
 - **Genres**: Tagged genre categories
 - **Network and Streaming**: Broadcasting and streaming information
+- **Watch on [Service] Links**: Clickable chips appear below the streaming information for services with a synced deep link, opening the show's real page (or player, when available) on that service in a new tab. Services without a synced link yet, or ones not covered by this feature (mainly broadcast/cable networks), only show up in the plain-text streaming information above
 - **Watch Status Control**: Master control for entire show status
 - **Recommend Button**: Share this show with the KeepWatching community (see [Ratings & Recommendations](#ratings--recommendations) below)
 - **Start Rewatch Button**: Appears once the show is Watched or Up to Date; starts a new tracked viewing pass (see [Rewatch](#rewatch) below)

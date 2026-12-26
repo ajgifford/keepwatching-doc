@@ -158,7 +158,7 @@ The main information area provides:
 
 #### Details Grid
 
-- **Streaming Services**: Current availability across platforms
+- **Streaming Services**: Current availability across platforms, with clickable "Watch on [Service]" chips for services with a synced deep link — opens the movie's real page (or player, when available) on that service in a new tab. Services without a synced link yet, or ones not covered by this feature, only show up in the plain-text list
 - **Director**: Key creative personnel
 - **Production Companies**: Studios behind the film
 - **Genres**: Category tags displayed as interactive chips
