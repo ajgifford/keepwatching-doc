@@ -61,7 +61,7 @@ During the first 5 days of any month, or throughout December, a banner may appea
 
 ![Rate Your Library Button Screenshot](../images/home/home_rate_your_library_button.png)
 
-A **Rate Your Library (N)** button appears above the tabs whenever you have watched content that doesn't have a rating yet — shows marked **Watched** or **Up to Date**, and movies marked **Watched**, that you haven't rated. The number in the button is the count of unrated items. If everything you've watched is already rated, the button doesn't appear at all.
+A **Rate Your Library (N)** button appears above the tabs whenever you have watched content that doesn't have a rating yet — shows marked **Watched** or **Up to Date**, and movies marked **Watched**, that you haven't rated. An **Up to Date** show isn't included while its current season is still airing; it appears once the season's last episode has aired and you've watched it. You can still rate it at any time from its detail page. The number in the button is the count of unrated items. If everything you've watched is already rated, the button doesn't appear at all.
 
 Click it to open the **Rate Your Library** dialog, which steps through your unrated items one at a time:
 
